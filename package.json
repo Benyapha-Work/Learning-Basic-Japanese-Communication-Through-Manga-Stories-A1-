@@ -1,0 +1,9 @@
+{
+  "name": "nihongo-manga-a1",
+  "version": "1.0.0",
+  "private": true,
+  "description": "บทเรียนภาษาญี่ปุ่นเพื่อการสื่อสารเบื้องต้นผ่านเรื่องราวมังงะ (A1) マンガの物語で学ぶ初級日本語コミュニケーション（A1）",
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  }
+}
